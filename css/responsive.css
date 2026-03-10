@@ -1,0 +1,301 @@
+/* ================================================
+   MINDFUL DAWN — Responsive Stylesheet
+   ================================================ */
+
+/* ---------- Tablet (max-width: 1024px) ---------- */
+@media (max-width: 1024px) {
+  :root {
+    --section-padding: 80px;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    text-align: center;
+  }
+
+  .hero__content {
+    order: 1;
+  }
+
+  .hero__visual {
+    order: 0;
+  }
+
+  .hero__text {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero__actions {
+    justify-content: center;
+  }
+
+  .hero__stats {
+    justify-content: center;
+  }
+
+  .hero__visual-card {
+    max-width: 320px;
+  }
+
+  .benefits__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .mistakes__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .tips__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+/* ---------- Small Tablet / Large Mobile (max-width: 768px) ---------- */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 64px;
+  }
+
+  /* Navbar mobile */
+  .navbar__links {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(248, 247, 242, 0.98);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition);
+    z-index: 10001;
+    overflow-y: auto;
+  }
+
+  .navbar__links.open {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .navbar__links a {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text-main);
+  }
+
+  .navbar__cta {
+    display: none;
+  }
+
+  .navbar__toggle {
+    display: flex;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 120px 0 60px;
+    min-height: auto;
+  }
+
+  .hero__visual-card {
+    max-width: 280px;
+  }
+
+  .hero__float-card--1 {
+    right: 0;
+    top: 10%;
+  }
+
+  .hero__float-card--2 {
+    left: 0;
+    bottom: 15%;
+  }
+
+  /* Benefits */
+  .benefits__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .benefit-card {
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 28px 24px;
+  }
+
+  .benefit-card__icon {
+    margin: 0;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+  }
+
+  /* Mistakes */
+  .mistakes__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* Timeline */
+  .timeline {
+    padding-left: 32px;
+  }
+
+  .timeline::before {
+    left: 11px;
+  }
+
+  .timeline__marker {
+    left: -32px;
+  }
+
+  .timeline__content {
+    padding: 20px 24px;
+  }
+
+  /* Tips */
+  .tips__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* FAQ */
+  .faq__question {
+    padding: 18px 20px;
+    font-size: 0.98rem;
+  }
+
+  .faq__answer-inner {
+    padding: 16px 20px 24px;
+  }
+
+  /* CTA */
+  .final-cta__inner {
+    padding: 56px 28px;
+  }
+
+  /* Footer */
+  .footer__nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  /* Section Header */
+  .section__header {
+    margin-bottom: 40px;
+  }
+
+  .section__subtitle {
+    font-size: 0.95rem;
+  }
+}
+
+/* ---------- Mobile (max-width: 480px) ---------- */
+@media (max-width: 480px) {
+  :root {
+    --section-padding: 48px;
+  }
+
+  body {
+    font-size: 15px;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero__stats {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .hero__stat-number {
+    font-size: 1.4rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .hero__visual-card {
+    max-width: 240px;
+  }
+
+  .hero__float-card {
+    font-size: 0.75rem;
+    padding: 8px 14px;
+  }
+
+  .routine-type__tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .routine-type__tab {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+
+  .routine-type__panel-inner {
+    padding: 28px 20px;
+  }
+
+  .final-cta__inner {
+    padding: 40px 20px;
+  }
+
+  .benefit-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .benefit-card__icon {
+    margin: 0 auto;
+  }
+
+  .mistake-card__mistake,
+  .mistake-card__fix {
+    padding: 20px;
+  }
+}
+
+/* ---------- Prefers reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js-reveal-ready .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

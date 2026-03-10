@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindful Dawn — Start Your Day with Intention</title>
+  <meta name="description" content="Mindful Dawn helps you build a calmer, healthier, more intentional morning routine to improve focus, energy, and mood.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container">
+      <a href="#" class="navbar__logo">
+        <svg class="navbar__logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <path d="M16 6 C12 12, 8 16, 16 26 C24 16, 20 12, 16 6Z" fill="currentColor" opacity="0.25"/>
+          <path d="M16 8 C13.5 13, 11 16, 16 24 C21 16, 18.5 13, 16 8Z" fill="currentColor" opacity="0.5"/>
+        </svg>
+        <span>Mindful Dawn</span>
+      </a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#routine">Routine</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#cta" class="btn btn--primary navbar__cta">Start Your Routine</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="theme-toggle__sun" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4" fill="currentColor" opacity="0.2"/>
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2"/>
+          <path d="M12 20v2"/>
+          <path d="M4.93 4.93l1.41 1.41"/>
+          <path d="M17.66 17.66l1.41 1.41"/>
+          <path d="M2 12h2"/>
+          <path d="M20 12h2"/>
+          <path d="M6.34 17.66l-1.41 1.41"/>
+          <path d="M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <svg class="theme-toggle__moon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor" opacity="0.15"/>
+          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+          <circle cx="19" cy="5" r="0.8" fill="currentColor"/>
+          <circle cx="21" cy="9" r="0.5" fill="currentColor"/>
+          <circle cx="17" cy="3" r="0.5" fill="currentColor"/>
+        </svg>
+      </button>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section id="hero" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Mindful mornings for modern life</span>
+          <h1 class="hero__title">Start your day with a clear mind and steady energy.</h1>
+          <p class="hero__text">Build a healthier first hour with simple habits that support focus, mood, hydration, and calm.</p>
+          <div class="hero__actions">
+            <a href="#cta" class="btn btn--primary btn--lg">Start Your Routine</a>
+            <a href="#benefits" class="btn btn--outline btn--lg">Explore the Guide</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-number">20</span>
+              <span class="hero__stat-label">Minutes</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number">4</span>
+              <span class="hero__stat-label">Simple Steps</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number">∞</span>
+              <span class="hero__stat-label">Calmer Mornings</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__visual-card">
+            <div class="hero__glow"></div>
+            <div class="hero__sunrise">
+              <svg viewBox="0 0 400 400" fill="none" class="hero__sunrise-svg">
+                <defs>
+                  <radialGradient id="sunGlow" cx="50%" cy="60%" r="50%">
+                    <stop offset="0%" stop-color="#F5C882" stop-opacity="0.6"/>
+                    <stop offset="50%" stop-color="#E8B56A" stop-opacity="0.2"/>
+                    <stop offset="100%" stop-color="#6E8B74" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="hillGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#6E8B74" stop-opacity="0.3"/>
+                    <stop offset="100%" stop-color="#6E8B74" stop-opacity="0.08"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="400" fill="url(#sunGlow)"/>
+                <circle cx="200" cy="220" r="50" fill="#F5C882" opacity="0.7"/>
+                <circle cx="200" cy="220" r="35" fill="#F5C882" opacity="0.9"/>
+                <path d="M0 280 Q100 230, 200 260 Q300 290, 400 250 L400 400 L0 400Z" fill="url(#hillGrad)"/>
+                <path d="M0 310 Q150 270, 250 300 Q350 330, 400 290 L400 400 L0 400Z" fill="#6E8B74" opacity="0.12"/>
+              </svg>
+            </div>
+            <div class="hero__float-card hero__float-card--1">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v1m0 16v1m8.66-13.66l-.71.71M4.05 19.95l-.71.71M21 12h-1M4 12H3m16.66 7.66l-.71-.71M4.05 4.05l-.71-.71"/><circle cx="12" cy="12" r="4"/></svg>
+              <span>Morning Light</span>
+            </div>
+            <div class="hero__float-card hero__float-card--2">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/></svg>
+              <span>Hydration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY MORNINGS MATTER (BENEFITS) ========== -->
+    <section id="benefits" class="benefits section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Why it matters</span>
+          <h2 class="section__title">A calm morning shapes a better day.</h2>
+          <p class="section__subtitle">Your first hour sets the tone for everything that follows. A small shift in your morning can lead to clearer thinking, better energy, and a steadier mood.</p>
+        </div>
+        <div class="benefits__grid">
+          <!-- Card 1 - Focus -->
+          <div class="benefit-card">
+            <div class="benefit-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="6"/>
+                <circle cx="12" cy="12" r="2"/>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Sharper Focus</h3>
+            <p class="benefit-card__text">A quiet start helps your brain warm up naturally, so you can focus on what really matters — without the noise.</p>
+          </div>
+          <!-- Card 2 - Energy -->
+          <div class="benefit-card">
+            <div class="benefit-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Steady Energy</h3>
+            <p class="benefit-card__text">Hydration and light movement in the first 20 minutes help you feel awake without relying on caffeine spikes.</p>
+          </div>
+          <!-- Card 3 - Mood -->
+          <div class="benefit-card">
+            <div class="benefit-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Better Mood</h3>
+            <p class="benefit-card__text">Starting slow and with intention reduces the anxiety of rushing — and that calm feeling carries through the day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== COMMON MORNING MISTAKES ========== -->
+    <section id="mistakes" class="mistakes section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">What to avoid</span>
+          <h2 class="section__title">Common morning habits that drain your energy.</h2>
+          <p class="section__subtitle">Most people don't have bad mornings — they just have unintentional ones. Here are four habits worth rethinking.</p>
+        </div>
+        <div class="mistakes__grid">
+          <!-- Mistake 1 -->
+          <div class="mistake-card">
+            <div class="mistake-card__mistake">
+              <span class="mistake-card__badge mistake-card__badge--bad">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                Avoid
+              </span>
+              <h3>Reaching for your phone immediately</h3>
+              <p>Notifications, news, and social feeds hijack your attention before your brain is fully awake.</p>
+            </div>
+            <div class="mistake-card__fix">
+              <span class="mistake-card__badge mistake-card__badge--good">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Try instead
+              </span>
+              <p>Keep your phone in another room. Spend your first 10 minutes without a screen.</p>
+            </div>
+          </div>
+          <!-- Mistake 2 -->
+          <div class="mistake-card">
+            <div class="mistake-card__mistake">
+              <span class="mistake-card__badge mistake-card__badge--bad">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                Avoid
+              </span>
+              <h3>Skipping water</h3>
+              <p>After 7-8 hours of sleep, your body is dehydrated — and dehydration kills focus and energy.</p>
+            </div>
+            <div class="mistake-card__fix">
+              <span class="mistake-card__badge mistake-card__badge--good">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Try instead
+              </span>
+              <p>Prepare a glass of water the night before. Drink it right after waking.</p>
+            </div>
+          </div>
+          <!-- Mistake 3 -->
+          <div class="mistake-card">
+            <div class="mistake-card__mistake">
+              <span class="mistake-card__badge mistake-card__badge--bad">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                Avoid
+              </span>
+              <h3>Starting the day in a rush</h3>
+              <p>Rushing spikes cortisol and creates anxiety that follows you all morning long.</p>
+            </div>
+            <div class="mistake-card__fix">
+              <span class="mistake-card__badge mistake-card__badge--good">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Try instead
+              </span>
+              <p>Wake up 20 minutes earlier. Use that time for yourself, not your to-do list.</p>
+            </div>
+          </div>
+          <!-- Mistake 4 -->
+          <div class="mistake-card">
+            <div class="mistake-card__mistake">
+              <span class="mistake-card__badge mistake-card__badge--bad">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                Avoid
+              </span>
+              <h3>No intentional plan for the first hour</h3>
+              <p>Without a plan, your morning is shaped by whatever demands reach you first.</p>
+            </div>
+            <div class="mistake-card__fix">
+              <span class="mistake-card__badge mistake-card__badge--good">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Try instead
+              </span>
+              <p>Decide on 3 things to do each morning — and protect that time before anything else creeps in.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 20-MINUTE MORNING ROUTINE TIMELINE ========== -->
+    <section id="routine" class="routine section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Your morning routine</span>
+          <h2 class="section__title">A simple 20-minute routine that works.</h2>
+          <p class="section__subtitle">You don't need an hour-long ritual. Just 20 minutes of intentional habits can change the way your day feels.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__marker">
+              <span class="timeline__time">0–3 min</span>
+            </div>
+            <div class="timeline__content">
+              <div class="timeline__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/></svg>
+              </div>
+              <h3>Drink water and breathe</h3>
+              <p>Start with a glass of water. Take five slow, deep breaths. Let your body wake up gently.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__marker">
+              <span class="timeline__time">3–7 min</span>
+            </div>
+            <div class="timeline__content">
+              <div class="timeline__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+              </div>
+              <h3>Light movement or stretching</h3>
+              <p>Gentle stretching, a short walk, or simple yoga. Move just enough to feel alert and present.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__marker">
+              <span class="timeline__time">7–12 min</span>
+            </div>
+            <div class="timeline__content">
+              <div class="timeline__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+              </div>
+              <h3>No-phone quiet planning</h3>
+              <p>Write your top 3 priorities. Set an intention for the day. No screens, no scrolling.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__marker">
+              <span class="timeline__time">12–20 min</span>
+            </div>
+            <div class="timeline__content">
+              <div class="timeline__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v1m0 16v1m8.66-13.66l-.71.71M4.05 19.95l-.71.71M21 12h-1M4 12H3m16.66 7.66l-.71-.71M4.05 4.05l-.71-.71"/><circle cx="12" cy="12" r="4"/></svg>
+              </div>
+              <h3>Prepare for the day intentionally</h3>
+              <p>Get ready with purpose. Eat something light, review your plan, and step into the day with clarity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CHOOSE YOUR ROUTINE TYPE ========== -->
+    <section id="routine-type" class="routine-type section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Personalize it</span>
+          <h2 class="section__title">Choose a routine that fits your life.</h2>
+          <p class="section__subtitle">Not everyone's morning looks the same. Pick the version that matches your schedule and needs.</p>
+        </div>
+        <div class="routine-type__tabs" role="tablist" aria-label="Routine type selector">
+          <button class="routine-type__tab active" role="tab" aria-selected="true" aria-controls="panel-student" id="tab-student" data-tab="student">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+            Student
+          </button>
+          <button class="routine-type__tab" role="tab" aria-selected="false" aria-controls="panel-office" id="tab-office" data-tab="office">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+            Office Worker
+          </button>
+          <button class="routine-type__tab" role="tab" aria-selected="false" aria-controls="panel-creative" id="tab-creative" data-tab="creative">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+            Creative / Freelancer
+          </button>
+        </div>
+        <div class="routine-type__panels">
+          <!-- Student Panel -->
+          <div class="routine-type__panel active" role="tabpanel" id="panel-student" aria-labelledby="tab-student">
+            <div class="routine-type__panel-inner">
+              <div class="routine-type__panel-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+              </div>
+              <h3>The Student Morning</h3>
+              <p class="routine-type__panel-desc">Quick, focused, and designed for late risers with early obligations.</p>
+              <ul class="routine-type__panel-list">
+                <li>
+                  <strong>0–3 min:</strong> Water + 3 deep breaths at your desk
+                </li>
+                <li>
+                  <strong>3–7 min:</strong> Quick stretch — neck, shoulders, back
+                </li>
+                <li>
+                  <strong>7–12 min:</strong> Review today's class or study plan (no phone)
+                </li>
+                <li>
+                  <strong>12–20 min:</strong> Light breakfast + pack what you need
+                </li>
+              </ul>
+              <p class="routine-type__panel-tip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                <em>Tip: Set a single alarm 20 minutes before your actual deadline. Use that as your routine buffer.</em>
+              </p>
+            </div>
+          </div>
+          <!-- Office Worker Panel -->
+          <div class="routine-type__panel" role="tabpanel" id="panel-office" aria-labelledby="tab-office" hidden>
+            <div class="routine-type__panel-inner">
+              <div class="routine-type__panel-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+              </div>
+              <h3>The Office Worker Morning</h3>
+              <p class="routine-type__panel-desc">Structured enough to create calm before the commute or first meeting.</p>
+              <ul class="routine-type__panel-list">
+                <li>
+                  <strong>0–3 min:</strong> Water + slow breathing while the coffee brews
+                </li>
+                <li>
+                  <strong>3–7 min:</strong> Light movement — walk to the window, stretch
+                </li>
+                <li>
+                  <strong>7–12 min:</strong> Review calendar and choose your top 3 priorities
+                </li>
+                <li>
+                  <strong>12–20 min:</strong> Get ready with purpose — no rushing, no multitasking
+                </li>
+              </ul>
+              <p class="routine-type__panel-tip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                <em>Tip: Leave your work bag ready the night before. It buys you 10 minutes of calm.</em>
+              </p>
+            </div>
+          </div>
+          <!-- Creative / Freelancer Panel -->
+          <div class="routine-type__panel" role="tabpanel" id="panel-creative" aria-labelledby="tab-creative" hidden>
+            <div class="routine-type__panel-inner">
+              <div class="routine-type__panel-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+              </div>
+              <h3>The Creative Morning</h3>
+              <p class="routine-type__panel-desc">Flexible, expressive, and built for people who set their own hours.</p>
+              <ul class="routine-type__panel-list">
+                <li>
+                  <strong>0–3 min:</strong> Water + look outside — reconnect with the real world
+                </li>
+                <li>
+                  <strong>3–7 min:</strong> Movement — dance, yoga, walk — anything that feels good
+                </li>
+                <li>
+                  <strong>7–12 min:</strong> Free-write or sketch for 5 minutes — no editing
+                </li>
+                <li>
+                  <strong>12–20 min:</strong> Set 1 creative priority + prepare your environment
+                </li>
+              </ul>
+              <p class="routine-type__panel-tip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                <em>Tip: Protect your first creative hour. Don't check email or reply to messages until after your first deep work block.</em>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TIPS CARDS ========== -->
+    <section id="tips" class="tips section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Quick wins</span>
+          <h2 class="section__title">Simple tips for better mornings.</h2>
+          <p class="section__subtitle">Small changes you can start tonight — no willpower required.</p>
+        </div>
+        <div class="tips__grid">
+          <div class="tip-card">
+            <div class="tip-card__number">01</div>
+            <h3 class="tip-card__title">Put your phone away from your bed</h3>
+            <p class="tip-card__text">If your phone is out of reach, you're less likely to scroll and more likely to start your morning on your terms.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-card__number">02</div>
+            <h3 class="tip-card__title">Prepare water the night before</h3>
+            <p class="tip-card__text">A glass of water on your nightstand makes hydration effortless — no decision-making needed.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-card__number">03</div>
+            <h3 class="tip-card__title">Keep the first 10 minutes quiet</h3>
+            <p class="tip-card__text">No music, no news, no podcasts. Let your thoughts settle before you invite the world in.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-card__number">04</div>
+            <h3 class="tip-card__title">Get natural light early</h3>
+            <p class="tip-card__text">Sunlight in the first 30 minutes helps reset your circadian rhythm and boosts alertness naturally.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-card__number">05</div>
+            <h3 class="tip-card__title">Choose one priority, not ten</h3>
+            <p class="tip-card__text">One clear focus for the morning beats a long to-do list. Do less, but do it with intention.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-card__number">06</div>
+            <h3 class="tip-card__title">Keep your routine realistic</h3>
+            <p class="tip-card__text">The best routine is one you'll actually do. Start with 10 minutes and grow from there.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ACCORDION ========== -->
+    <section id="faq" class="faq section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Common questions</span>
+          <h2 class="section__title">We get it — mornings are hard.</h2>
+          <p class="section__subtitle">Here are honest answers to the questions people usually ask about building a morning routine.</p>
+        </div>
+        <div class="faq__list">
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>What if I wake up late?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">
+                <p>Then do a shorter version. Even 5 minutes of intentional calm is better than 0. The routine is a guideline, not a rigid rule. Adapt it to the time you have.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>Do I need a perfect routine every day?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">
+                <p>No. Consistency matters more than perfection. Some mornings will be messy — and that's fine. The goal is to have more calm mornings than chaotic ones.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>Should I avoid my phone completely?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">
+                <p>Not forever — just for the first 10-20 minutes. That's enough to let your mind settle before reacting to notifications. After your routine, use your phone normally.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>Can a short routine really help?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">
+                <p>Yes. Research shows that even brief mindful transitions — like breathing and hydrating — can significantly lower stress hormones and improve cognitive performance throughout the day.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>How long until I notice a difference?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">
+                <p>Most people feel a difference within a week. The first few days may feel forced, but by day 5-7, the calm becomes something you look forward to.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FINAL CTA ========== -->
+    <section id="cta" class="final-cta section">
+      <div class="container">
+        <div class="final-cta__inner">
+          <div class="final-cta__glow"></div>
+          <span class="section__eyebrow">Ready to begin?</span>
+          <h2 class="final-cta__title">Better mornings begin with smaller choices.</h2>
+          <p class="final-cta__text">You don't need a perfect life. You need a calmer first hour.</p>
+          <a href="#hero" class="btn btn--primary btn--lg final-cta__btn">Start Your Routine</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="footer__logo">
+          <svg class="footer__logo-icon" width="24" height="24" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M16 6 C12 12, 8 16, 16 26 C24 16, 20 12, 16 6Z" fill="currentColor" opacity="0.25"/>
+            <path d="M16 8 C13.5 13, 11 16, 16 24 C21 16, 18.5 13, 16 8Z" fill="currentColor" opacity="0.5"/>
+          </svg>
+          Mindful Dawn
+        </a>
+        <p class="footer__tagline">A calmer morning, a better day. Small habits that help you start with clarity, energy, and intention.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="#benefits">Benefits</a></li>
+          <li><a href="#routine">Routine</a></li>
+          <li><a href="#tips">Tips</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Mindful Dawn. Designed with calm by <a href="https://www.linkedin.com/in/ziad-al-husseiny-79581132b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BS1%2BYncd%2BTQKkx1IxRyISog%3D%3D" target="_blank" rel="noopener noreferrer" class="footer__credit">Ziad Al-Husseiny</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
